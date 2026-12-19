@@ -13,9 +13,9 @@ I am an internal audit and finance professional based in Oman, combining industr
 ## Portfolio
 | Project | Description | Evidence |
 |---|---|---|
-| DocLedger | Local Python PDF/OCR-to-Excel prototype; review flags, manual corrections and audit log | Five automated tests passed with fictional documents; source package prepared |
-| Workshop Desk | Job order tracking, maintenance status, prioritisation and CSV export | Anonymised interactive demo prepared |
-| Industrial rack concept | Original illustrative 3D storage geometry | OBJ concept model prepared; not a structural design |
+| DocLedger | Local Python PDF/OCR-to-Excel prototype; review flags, manual corrections and audit log | [Python source, test results and sample documents](projects/docledger/) · [Download runnable demo](docs/assets/DocLedger-demo.zip) |
+| Workshop Desk | Job order tracking, maintenance status, prioritisation and CSV export | [Interactive workshop demonstration](https://nsa1991.github.io/professional-portfolio/#workshop) |
+| Industrial rack concept | Original illustrative 3D storage geometry | [OBJ model](docs/assets/rack-concept.obj) · [Preview](docs/assets/rack-concept.png); not a structural design |
 | Nizwa Engineering | Workplace website contribution | [Public website](https://nizwaeng.com/) |
 | Al Rumeli | Workplace website contribution | [Public website](https://www.alrumeli.com/) |
 
@@ -25,4 +25,9 @@ CA Intermediate; internal audit, financial reporting, industrial operations and 
 The included demonstrations use fictional records. Company websites are links only; no employer source code, internal records or proprietary models are published. The demonstrations are prototypes, not claims of paid freelance contracts or production certification.
 
 ## Project files
-The validated portfolio backup and demonstrations are prepared for upload; this repository is being populated.
+- [Live portfolio](https://nsa1991.github.io/professional-portfolio/)
+- [Expanded portfolio gallery](https://nsa1991.github.io/professional-portfolio/docs/)
+- [Sample Excel output](docs/assets/sample-output.xlsx)
+- [DocLedger test results](projects/docledger/TEST-RESULTS.md)
+
+The Python demo runs locally after installing Python dependencies and Tesseract OCR. The workshop demo is a browser prototype. All example data is fictional.
