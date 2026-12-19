@@ -13,6 +13,7 @@ I am an internal audit and finance professional based in Oman, combining industr
 ## Portfolio
 | Project | Description | Evidence |
 |---|---|---|
+| LedgerCheck | Browser-based finance reconciliation; CSV import, exception review and export | [Interactive demo](https://nsa1991.github.io/professional-portfolio/docs/ledgercheck.html) |
 | DocLedger | Local Python PDF/OCR-to-Excel prototype; review flags, manual corrections and audit log | [Python source, test results and sample documents](projects/docledger/) · [Download runnable demo](docs/assets/DocLedger-demo.zip) |
 | Workshop Desk | Job order tracking, maintenance status, prioritisation and CSV export | [Interactive workshop demonstration](https://nsa1991.github.io/professional-portfolio/#workshop) |
 | Industrial rack concept | Original illustrative 3D storage geometry | [OBJ model](docs/assets/rack-concept.obj) · [Preview](docs/assets/rack-concept.png); not a structural design |
